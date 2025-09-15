@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Desimal ke Biner</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/styles/styles.css" />
+  </head>
+  <body class="bg">
+    <div class="navbar">
+      <img id="logoUmrah" src="/static/gambar/logoumrah.png" alt="Logo Umrah" />
+      <ul class="menu" id="menu">
+        <li>Alfian Seftina Sari - 2301020092</li>
+        <li>Fiana Wahyu Laura - 2301020082</li>
+        <li>Indra Sugara - 2301020084</li>
+        <li>Kaka Puri - 2301020078</li>
+      </ul>
+    </div>
+    <h1>Konversi Desimal ke Biner</h1>
+    <form action="/process_text" method="post" onsubmit="processInput(event)">
+      <label for="input_text">Masukkan angka:</label>
+      <input type="text" id="input_text" name="input_text" required />
+      <button type="submit">Muat</button>
+    </form>
+    <h2>Hasil:</h2>
+    <div id="hasil">Belum ada hasil.</div>
+    <h2>Pita proses:</h2>
+    <div class="tape" id="tape"></div>
+    <h2>Kondisi State:</h2>
+    <div id="state_visualization" class="state-visualization">
+      <div class="state" id="state_q0">q0</div>
+      <div class="state" id="state_q_divide">q_divide</div>
+      <div class="state" id="state_q_write">q_write</div>
+      <div class="state" id="state_q_continue">q_continue</div>
+      <div class="state" id="state_q_halt">q_halt</div>
+    </div>
+    <div class="controls">
+      <button id="play_button">Play</button>
+      <button id="pause_button">Pause</button>
+      <button id="step_button">Step</button>
+      <button id="reset_button">Reset</button>
+      <label for="speed">Speed:</label>
+      <input type="range" id="speed" min="1" max="10" value="5" />
+    </div>
+    <div class="info-panel">
+      <h3>Step: <span id="step_count">0</span></h3>
+      <h3>State: <span id="current_state">q0</span></h3>
+      <h3>Action: <span id="current_action">Tidak ada aksi.</span></h3>
+    </div>
+    <progress id="progress_bar" value="0" max="100"></progress>
+    <footer>
+      <p>&copy; Konversi Desimal ke Biner. Kelompok kami TBFO.</p>
+    </footer>
+    <script src="/static/styles/scripts.js"></script>
+  </body>
+</html>
